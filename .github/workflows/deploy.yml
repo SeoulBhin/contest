@@ -18,6 +18,7 @@ concurrency:
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  TZ: Asia/Seoul # D-day 로 마감일을 계산하므로 한국 날짜 기준
 
 jobs:
   crawl:
@@ -40,6 +41,9 @@ jobs:
 
       - name: Install Python dependencies
         run: pip install -r crawler/requirements.txt
+
+      - name: Test crawler
+        run: python -m unittest crawler.tests.test_relevance
 
       - name: Run crawler
         run: python -m crawler.main

@@ -48,6 +48,26 @@ def parse_korean_date(text: str) -> Optional[str]:
     return None
 
 
+def fix_year(start: Optional[str], deadline: str, is_open: bool, today: Optional[str] = None) -> tuple[Optional[str], str]:
+    """연도 없이 적힌 접수 기간의 연도를 맞춘다.
+
+    아직 접수 중이거나 접수 전인데 마감이 과거면 내년 날짜다.
+    시작이 마감보다 늦으면 해를 넘긴 기간이다.
+    """
+    today = today or datetime.now().strftime("%Y-%m-%d")
+
+    def shift(date: str, years: int) -> str:
+        return f"{int(date[:4]) + years}{date[4:]}"
+
+    if is_open and deadline < today:
+        deadline = shift(deadline, 1)
+    if start:
+        start = deadline[:4] + start[4:]
+        if start > deadline:
+            start = shift(start, -1)
+    return start, deadline
+
+
 def extract_date_range(text: str) -> tuple[Optional[str], Optional[str]]:
     """텍스트에서 시작일~마감일 추출
 

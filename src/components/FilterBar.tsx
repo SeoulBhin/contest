@@ -47,7 +47,7 @@ export default function FilterBar({
           </button>
         ))}
       </div>
-      <div className="flex gap-1.5 sm:ml-auto">
+      <div className="flex flex-wrap gap-1.5 sm:ml-auto sm:shrink-0">
         {sources.map((src) => (
           <button
             key={src}

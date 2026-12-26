@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .scrapers import ContestKoreaScraper, ThinkContestScraper, LinkareerScraper, WevityScraper, DaconScraper
 from .utils.dedup import deduplicate_contests
+from .utils.relevance import refine
 
 # 로깅 설정
 logging.basicConfig(
@@ -120,7 +121,7 @@ def main():
 
     # 실패한 소스의 기존 데이터 유지
     retained = [c for c in existing if c.get("source") not in succeeded_sources]
-    all_contests = new_contests + retained
+    all_contests = refine(new_contests + retained)
 
     # 중복 제거
     all_contests = deduplicate_contests(all_contests)

@@ -1,8 +1,7 @@
 export function getDDay(deadline: string): number {
-  const now = new Date();
-  const deadlineDate = new Date(deadline + "T23:59:59+09:00");
-  const diff = deadlineDate.getTime() - now.getTime();
-  return Math.ceil(diff / (1000 * 60 * 60 * 24));
+  // 시각이 아니라 한국 날짜끼리 뺀다(마감 당일이 0)
+  const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" });
+  return Math.round((Date.parse(deadline) - Date.parse(today)) / 86_400_000);
 }
 
 export function formatDate(dateStr: string): string {

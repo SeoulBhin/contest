@@ -5,7 +5,7 @@ import requests
 from bs4 import BeautifulSoup
 from datetime import datetime
 from .base import BaseScraper, ContestItem
-from ..utils.date_parser import parse_korean_date
+from ..utils.date_parser import fix_year, parse_korean_date
 
 
 class ContestKoreaScraper(BaseScraper):
@@ -104,6 +104,11 @@ class ContestKoreaScraper(BaseScraper):
 
         if not deadline:
             return None
+
+        text = item.get_text(" ", strip=True)
+        is_open = bool(re.search(r"D-\d+|접수중|접수예정|마감임박", text))
+        if not (step1 and re.search(r"\d{4}[.\-/]", step1.get_text())):
+            start_date, deadline = fix_year(start_date, deadline, is_open)
 
         if not start_date:
             start_date = datetime.now().strftime("%Y-%m-%d")
