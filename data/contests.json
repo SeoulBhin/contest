@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T11:07:27.204600",
-  "totalCount": 10,
+  "lastUpdated": "2026-12-28T11:31:52.256855",
+  "totalCount": 14,
   "contests": [
     {
       "id": "dacon-236749",
@@ -20,7 +20,7 @@
         "오디오",
         "딥보이스"
       ],
-      "scrapedAt": "2026-12-27T11:07:27.199366",
+      "scrapedAt": "2026-12-28T11:31:52.252338",
       "status": "completed"
     },
     {
@@ -41,7 +41,7 @@
         "컴퓨터비전",
         "고의교통사고"
       ],
-      "scrapedAt": "2026-12-27T11:07:27.199378",
+      "scrapedAt": "2026-12-28T11:31:52.252347",
       "status": "completed"
     },
     {
@@ -62,7 +62,7 @@
         "자연어처리",
         "법령 위반사항 모니터링"
       ],
-      "scrapedAt": "2026-12-27T11:07:27.199390",
+      "scrapedAt": "2026-12-28T11:31:52.252357",
       "status": "completed"
     },
     {
@@ -83,7 +83,7 @@
         "개체 매칭",
         "해운물류"
       ],
-      "scrapedAt": "2026-12-27T11:07:27.199342",
+      "scrapedAt": "2026-12-28T11:31:52.252312",
       "status": "completed"
     },
     {
@@ -101,7 +101,25 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T11:06:34.493260",
+      "scrapedAt": "2026-12-28T11:30:52.668401",
+      "status": "active"
+    },
+    {
+      "id": "thinkcontest-113862",
+      "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+      "description": "",
+      "organizer": "국립경국대학교",
+      "deadline": "2026-12-31",
+      "startDate": "2026-12-28",
+      "prize": "",
+      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113862",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/2fc847dd573f4999b6735a1c694147da.jpg",
+      "category": "ai_ml",
+      "source": "thinkcontest",
+      "tags": [
+        "AI"
+      ],
+      "scrapedAt": "2026-12-28T11:30:55.221822",
       "status": "active"
     },
     {
@@ -119,7 +137,43 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T11:06:34.493647",
+      "scrapedAt": "2026-12-28T11:30:52.668862",
+      "status": "active"
+    },
+    {
+      "id": "contestkorea-202612190008",
+      "title": "NPU Physical AI Challenge 2027",
+      "description": "",
+      "organizer": "㈜딥엑스, 한국AI반도체팹리스산업협회, 서울대학교 AI반도체대학원사업단",
+      "deadline": "2027-01-08",
+      "startDate": "2026-12-28",
+      "prize": "",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612190008",
+      "thumbnailUrl": "https://www.contestkorea.com/pub/img/board/ic_new.gif",
+      "category": "ai_ml",
+      "source": "contestkorea",
+      "tags": [
+        "AI"
+      ],
+      "scrapedAt": "2026-12-28T11:30:52.666533",
+      "status": "active"
+    },
+    {
+      "id": "wevity-112961",
+      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
+      "description": "",
+      "organizer": "(주)딥엑스",
+      "deadline": "2027-01-09",
+      "startDate": "2026-12-28",
+      "prize": "",
+      "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
+      "thumbnailUrl": "",
+      "category": "ai_ml",
+      "source": "wevity",
+      "tags": [
+        "AI"
+      ],
+      "scrapedAt": "2026-12-28T11:31:41.915657",
       "status": "active"
     },
     {
@@ -128,7 +182,7 @@
       "description": "",
       "organizer": "makeitall",
       "deadline": "2027-01-10",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://linkareer.com/activity/373390",
       "thumbnailUrl": "",
@@ -137,7 +191,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T11:06:45.401896",
+      "scrapedAt": "2026-12-28T11:31:07.652485",
       "status": "active"
     },
     {
@@ -146,14 +200,14 @@
       "description": "",
       "organizer": "주식회사 어크로스",
       "deadline": "2027-01-12",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112974",
       "thumbnailUrl": "",
       "category": "sw_general",
       "source": "wevity",
       "tags": [],
-      "scrapedAt": "2026-12-27T11:07:21.741495",
+      "scrapedAt": "2026-12-28T11:31:44.863692",
       "status": "active"
     },
     {
@@ -162,7 +216,7 @@
       "description": "",
       "organizer": "한국정보기술진흥원",
       "deadline": "2027-01-25",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
       "thumbnailUrl": "",
@@ -171,7 +225,25 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T11:07:17.117100",
+      "scrapedAt": "2026-12-28T11:31:41.948330",
+      "status": "active"
+    },
+    {
+      "id": "thinkcontest-113857",
+      "title": "제1회 AI 문해력 경진대회",
+      "description": "",
+      "organizer": "국제AI실무자격검정원",
+      "deadline": "2027-01-31",
+      "startDate": "2026-12-28",
+      "prize": "",
+      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113857",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/68c1e202221c4849a00691431e6760f2.jpg",
+      "category": "ai_ml",
+      "source": "thinkcontest",
+      "tags": [
+        "AI"
+      ],
+      "scrapedAt": "2026-12-28T11:30:55.221923",
       "status": "active"
     },
     {
@@ -180,7 +252,7 @@
       "description": "",
       "organizer": "컴투스",
       "deadline": "2027-02-26",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112947",
       "thumbnailUrl": "",
@@ -189,7 +261,7 @@
       "tags": [
         "게임"
       ],
-      "scrapedAt": "2026-12-27T11:07:21.766460",
+      "scrapedAt": "2026-12-28T11:31:44.901380",
       "status": "active"
     }
   ]
