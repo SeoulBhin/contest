@@ -1,70 +1,7 @@
 {
-  "lastUpdated": "2026-12-29T13:30:36.150595",
-  "totalCount": 15,
+  "lastUpdated": "2026-12-30T12:09:06.084826",
+  "totalCount": 11,
   "contests": [
-    {
-      "id": "dacon-236749",
-      "title": "딥보이스 범죄 대응을 위한 AI 탐지 모델 경진대회",
-      "description": "",
-      "organizer": "",
-      "deadline": "2026-09-30",
-      "startDate": "2026-08-26",
-      "prize": "4200만원",
-      "url": "https://dacon.io/competitions/official/236749/overview",
-      "thumbnailUrl": "",
-      "category": "algorithm",
-      "source": "dacon",
-      "tags": [
-        "알고리즘",
-        "코드 제출 평가",
-        "오디오",
-        "딥보이스"
-      ],
-      "scrapedAt": "2026-12-29T13:30:36.143840",
-      "status": "completed"
-    },
-    {
-      "id": "dacon-236753",
-      "title": "블랙박스 영상 기반 지능형 고의사고 분석 모델 AI 경진대회",
-      "description": "",
-      "organizer": "",
-      "deadline": "2026-09-30",
-      "startDate": "2026-08-26",
-      "prize": "4200만원",
-      "url": "https://dacon.io/competitions/official/236753/overview",
-      "thumbnailUrl": "",
-      "category": "algorithm",
-      "source": "dacon",
-      "tags": [
-        "알고리즘",
-        "코드 제출 평가",
-        "컴퓨터비전",
-        "고의교통사고"
-      ],
-      "scrapedAt": "2026-12-29T13:30:36.143851",
-      "status": "completed"
-    },
-    {
-      "id": "dacon-236754",
-      "title": "나라장터 자체입찰 공고 법령 위반사항 모니터링 AI 경진대회",
-      "description": "",
-      "organizer": "",
-      "deadline": "2026-09-30",
-      "startDate": "2026-08-26",
-      "prize": "4200만원",
-      "url": "https://dacon.io/competitions/official/236754/overview",
-      "thumbnailUrl": "",
-      "category": "algorithm",
-      "source": "dacon",
-      "tags": [
-        "알고리즘",
-        "코드 제출 평가",
-        "자연어처리",
-        "법령 위반사항 모니터링"
-      ],
-      "scrapedAt": "2026-12-29T13:30:36.143862",
-      "status": "completed"
-    },
     {
       "id": "dacon-236771",
       "title": "항만 문제해결을 위한 AI 기술 공모전",
@@ -83,7 +20,7 @@
         "개체 매칭",
         "해운물류"
       ],
-      "scrapedAt": "2026-12-29T13:30:36.143818",
+      "scrapedAt": "2026-12-30T12:09:06.080684",
       "status": "completed"
     },
     {
@@ -101,7 +38,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-29T13:29:37.295355",
+      "scrapedAt": "2026-12-30T12:08:17.606354",
       "status": "active"
     },
     {
@@ -119,7 +56,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-29T13:29:37.298601",
+      "scrapedAt": "2026-12-30T12:08:17.608264",
       "status": "active"
     },
     {
@@ -128,7 +65,7 @@
       "description": "",
       "organizer": "한국여성건축가협회",
       "deadline": "2026-12-31",
-      "startDate": "2026-12-29",
+      "startDate": "2026-12-30",
       "prize": "",
       "url": "https://linkareer.com/activity/374092",
       "thumbnailUrl": "",
@@ -137,25 +74,25 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-29T13:29:52.215233",
+      "scrapedAt": "2026-12-30T12:08:25.521048",
       "status": "active"
     },
     {
-      "id": "linkareer-373954",
-      "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
+      "id": "thinkcontest-113925",
+      "title": "『AI × Energy POWER SHIFT 1권 BRAIN 두뇌』 서평 공모전",
       "description": "",
-      "organizer": "국립공주대학교 앵커사업단",
-      "deadline": "2027-01-04",
-      "startDate": "2026-12-29",
+      "organizer": "도서출판 하영인",
+      "deadline": "2027-01-06",
+      "startDate": "2026-12-30",
       "prize": "",
-      "url": "https://linkareer.com/activity/373954",
-      "thumbnailUrl": "",
+      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113925",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/b35940af9f3e4df694b6c20cc061ff05.png",
       "category": "ai_ml",
-      "source": "linkareer",
+      "source": "thinkcontest",
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-29T13:29:53.120964",
+      "scrapedAt": "2026-12-30T12:08:19.889972",
       "status": "active"
     },
     {
@@ -173,7 +110,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-29T13:29:37.296024",
+      "scrapedAt": "2026-12-30T12:08:17.606738",
       "status": "active"
     },
     {
@@ -182,7 +119,7 @@
       "description": "",
       "organizer": "(주)딥엑스",
       "deadline": "2027-01-08",
-      "startDate": "2026-12-29",
+      "startDate": "2026-12-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
       "thumbnailUrl": "",
@@ -191,25 +128,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-29T13:30:26.438558",
-      "status": "active"
-    },
-    {
-      "id": "thinkcontest-113888",
-      "title": "﻿NEXT PRODUCT : 피지컬 AI 메이커톤",
-      "description": "",
-      "organizer": "성균관대학교 앵커사업단",
-      "deadline": "2027-01-10",
-      "startDate": "2026-12-22",
-      "prize": "200만 원",
-      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113888",
-      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/b2e0daad4c344d7d995474c0e8c0cb83.jpg",
-      "category": "hackathon",
-      "source": "thinkcontest",
-      "tags": [
-        "AI"
-      ],
-      "scrapedAt": "2026-12-29T13:29:39.355650",
+      "scrapedAt": "2026-12-30T12:08:55.230797",
       "status": "active"
     },
     {
@@ -218,14 +137,14 @@
       "description": "",
       "organizer": "주식회사 어크로스",
       "deadline": "2027-01-11",
-      "startDate": "2026-12-29",
+      "startDate": "2026-12-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112974",
       "thumbnailUrl": "",
       "category": "sw_general",
       "source": "wevity",
       "tags": [],
-      "scrapedAt": "2026-12-29T13:30:31.380622",
+      "scrapedAt": "2026-12-30T12:08:59.421828",
       "status": "active"
     },
     {
@@ -234,7 +153,7 @@
       "description": "",
       "organizer": "한국정보기술진흥원",
       "deadline": "2027-01-24",
-      "startDate": "2026-12-29",
+      "startDate": "2026-12-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
       "thumbnailUrl": "",
@@ -243,25 +162,25 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-29T13:30:26.470662",
+      "scrapedAt": "2026-12-30T12:08:55.261184",
       "status": "active"
     },
     {
-      "id": "linkareer-373981",
+      "id": "contestkorea-202612270001",
       "title": "제1회 AI 문해력 경진대회",
       "description": "",
       "organizer": "국제AI실무자격검정원",
       "deadline": "2027-01-31",
-      "startDate": "2026-12-29",
+      "startDate": "2026-12-27",
       "prize": "",
-      "url": "https://linkareer.com/activity/373981",
-      "thumbnailUrl": "",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612270001",
+      "thumbnailUrl": "https://www.contestkorea.com/pub/img/board/ic_new.gif",
       "category": "ai_ml",
-      "source": "linkareer",
+      "source": "contestkorea",
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-29T13:29:52.946258",
+      "scrapedAt": "2026-12-30T12:08:17.606946",
       "status": "active"
     },
     {
@@ -270,7 +189,7 @@
       "description": "",
       "organizer": "컴투스",
       "deadline": "2027-02-25",
-      "startDate": "2026-12-29",
+      "startDate": "2026-12-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112947",
       "thumbnailUrl": "",
@@ -279,7 +198,7 @@
       "tags": [
         "게임"
       ],
-      "scrapedAt": "2026-12-29T13:30:31.413024",
+      "scrapedAt": "2026-12-30T12:08:59.454671",
       "status": "active"
     }
   ]
