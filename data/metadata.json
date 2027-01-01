@@ -1,28 +1,28 @@
 {
-  "lastCrawl": "2026-12-31T12:14:37.106183",
+  "lastCrawl": "2027-01-01T12:24:20.349947",
   "sources": {
     "contestkorea": {
-      "lastSuccess": "2026-12-31T12:14:39.039455",
+      "lastSuccess": "2027-01-01T12:24:22.544298",
       "count": 13,
       "errors": []
     },
     "thinkcontest": {
-      "lastSuccess": "2026-12-31T12:14:40.865001",
+      "lastSuccess": "2027-01-01T12:24:24.639865",
       "count": 1,
       "errors": []
     },
     "linkareer": {
-      "lastSuccess": "2026-12-31T12:15:15.813728",
-      "count": 3,
+      "lastSuccess": "2027-01-01T12:25:01.795059",
+      "count": 1,
       "errors": []
     },
     "wevity": {
-      "lastSuccess": "2026-12-31T12:15:31.083267",
-      "count": 9,
+      "lastSuccess": "2027-01-01T12:25:17.457039",
+      "count": 10,
       "errors": []
     },
     "dacon": {
-      "lastSuccess": "2026-12-31T12:15:32.306387",
+      "lastSuccess": "2027-01-01T12:25:18.631130",
       "count": 15,
       "errors": []
     }

@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T12:15:32.310875",
-  "totalCount": 10,
+  "lastUpdated": "2027-01-01T12:25:18.635554",
+  "totalCount": 8,
   "contests": [
     {
       "id": "dacon-236771",
@@ -20,44 +20,8 @@
         "개체 매칭",
         "해운물류"
       ],
-      "scrapedAt": "2026-12-31T12:15:32.304905",
+      "scrapedAt": "2027-01-01T12:25:18.629640",
       "status": "completed"
-    },
-    {
-      "id": "contestkorea-202612280001",
-      "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
-      "description": "",
-      "organizer": "국립경국대학교",
-      "deadline": "2026-12-31",
-      "startDate": "2026-12-28",
-      "prize": "",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612280001",
-      "thumbnailUrl": "https://www.contestkorea.com/pub/img/board/ic_new.gif",
-      "category": "ai_ml",
-      "source": "contestkorea",
-      "tags": [
-        "AI"
-      ],
-      "scrapedAt": "2026-12-31T12:14:39.035871",
-      "status": "active"
-    },
-    {
-      "id": "thinkcontest-113937",
-      "title": "2027년 인문사회·예체능 AI 아이디어 경진대회",
-      "description": "",
-      "organizer": "국립창원대학교 DRIVE 부트캠프사업단",
-      "deadline": "2027-01-03",
-      "startDate": "2026-12-28",
-      "prize": "",
-      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113937",
-      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/3e66a1ac877449b8802a7e4d61588622.png",
-      "category": "ai_ml",
-      "source": "thinkcontest",
-      "tags": [
-        "AI"
-      ],
-      "scrapedAt": "2026-12-31T12:14:40.863979",
-      "status": "active"
     },
     {
       "id": "contestkorea-202612190008",
@@ -74,25 +38,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-31T12:14:39.036452",
-      "status": "active"
-    },
-    {
-      "id": "wevity-112961",
-      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
-      "description": "",
-      "organizer": "(주)딥엑스",
-      "deadline": "2027-01-08",
-      "startDate": "2026-12-31",
-      "prize": "",
-      "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
-      "thumbnailUrl": "",
-      "category": "ai_ml",
-      "source": "wevity",
-      "tags": [
-        "AI"
-      ],
-      "scrapedAt": "2026-12-31T12:15:23.337959",
+      "scrapedAt": "2027-01-01T12:24:22.541501",
       "status": "active"
     },
     {
@@ -101,33 +47,33 @@
       "description": "",
       "organizer": "주식회사 어크로스",
       "deadline": "2027-01-11",
-      "startDate": "2026-12-31",
+      "startDate": "2027-01-01",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112974",
       "thumbnailUrl": "",
       "category": "sw_general",
       "source": "wevity",
       "tags": [],
-      "scrapedAt": "2026-12-31T12:15:27.953979",
+      "scrapedAt": "2027-01-01T12:25:12.519785",
       "status": "active"
     },
     {
-      "id": "contestkorea-202612220041",
+      "id": "wevity-113148",
       "title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
       "description": "",
       "organizer": "키움증권",
       "deadline": "2027-01-22",
-      "startDate": "2026-12-17",
+      "startDate": "2027-01-01",
       "prize": "",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612220041",
-      "thumbnailUrl": "https://www.contestkorea.com/pub/img/board/ic_new.gif",
+      "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=113148",
+      "thumbnailUrl": "",
       "category": "hackathon",
-      "source": "contestkorea",
+      "source": "wevity",
       "tags": [
         "AI",
         "해커톤"
       ],
-      "scrapedAt": "2026-12-31T12:14:39.034973",
+      "scrapedAt": "2027-01-01T12:25:08.622260",
       "status": "active"
     },
     {
@@ -136,7 +82,7 @@
       "description": "",
       "organizer": "한국정보기술진흥원",
       "deadline": "2027-01-24",
-      "startDate": "2026-12-31",
+      "startDate": "2027-01-01",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
       "thumbnailUrl": "",
@@ -145,7 +91,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-31T12:15:23.370808",
+      "scrapedAt": "2027-01-01T12:25:08.659343",
       "status": "active"
     },
     {
@@ -163,7 +109,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-31T12:14:39.036743",
+      "scrapedAt": "2027-01-01T12:24:22.541785",
       "status": "active"
     },
     {
@@ -172,7 +118,7 @@
       "description": "",
       "organizer": "컴투스",
       "deadline": "2027-02-25",
-      "startDate": "2026-12-31",
+      "startDate": "2027-01-01",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112947",
       "thumbnailUrl": "",
@@ -181,7 +127,25 @@
       "tags": [
         "게임"
       ],
-      "scrapedAt": "2026-12-31T12:15:27.989784",
+      "scrapedAt": "2027-01-01T12:25:12.554734",
+      "status": "active"
+    },
+    {
+      "id": "contestkorea-202612280001",
+      "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+      "description": "",
+      "organizer": "국립경국대학교",
+      "deadline": "2027-12-31",
+      "startDate": "2027-12-28",
+      "prize": "",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612280001",
+      "thumbnailUrl": "https://www.contestkorea.com/pub/img/board/ic_new.gif",
+      "category": "ai_ml",
+      "source": "contestkorea",
+      "tags": [
+        "AI"
+      ],
+      "scrapedAt": "2027-01-01T12:24:22.540949",
       "status": "active"
     }
   ]
