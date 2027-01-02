@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T12:25:18.635554",
-  "totalCount": 8,
+  "lastUpdated": "2027-01-02T12:00:09.174927",
+  "totalCount": 9,
   "contests": [
     {
       "id": "dacon-236771",
@@ -20,7 +20,7 @@
         "개체 매칭",
         "해운물류"
       ],
-      "scrapedAt": "2027-01-01T12:25:18.629640",
+      "scrapedAt": "2027-01-02T12:00:09.169462",
       "status": "completed"
     },
     {
@@ -38,7 +38,26 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2027-01-01T12:24:22.541501",
+      "scrapedAt": "2027-01-02T11:59:20.214152",
+      "status": "active"
+    },
+    {
+      "id": "linkareer-374975",
+      "title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+      "description": "",
+      "organizer": "(주)스위그",
+      "deadline": "2027-01-10",
+      "startDate": "2027-01-02",
+      "prize": "",
+      "url": "https://linkareer.com/activity/374975",
+      "thumbnailUrl": "",
+      "category": "hackathon",
+      "source": "linkareer",
+      "tags": [
+        "AI",
+        "해커톤"
+      ],
+      "scrapedAt": "2027-01-02T11:59:29.695910",
       "status": "active"
     },
     {
@@ -46,15 +65,15 @@
       "title": "GenRank.com 개발·영상 공모전 2027",
       "description": "",
       "organizer": "주식회사 어크로스",
-      "deadline": "2027-01-11",
-      "startDate": "2027-01-01",
+      "deadline": "2027-01-12",
+      "startDate": "2027-01-02",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112974",
       "thumbnailUrl": "",
       "category": "sw_general",
       "source": "wevity",
       "tags": [],
-      "scrapedAt": "2027-01-01T12:25:12.519785",
+      "scrapedAt": "2027-01-02T12:00:02.913702",
       "status": "active"
     },
     {
@@ -62,8 +81,8 @@
       "title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
       "description": "",
       "organizer": "키움증권",
-      "deadline": "2027-01-22",
-      "startDate": "2027-01-01",
+      "deadline": "2027-01-23",
+      "startDate": "2027-01-02",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=113148",
       "thumbnailUrl": "",
@@ -73,7 +92,7 @@
         "AI",
         "해커톤"
       ],
-      "scrapedAt": "2027-01-01T12:25:08.622260",
+      "scrapedAt": "2027-01-02T11:59:59.819945",
       "status": "active"
     },
     {
@@ -81,8 +100,8 @@
       "title": "한국인공지능올림피아드 (KOAI) 2027",
       "description": "",
       "organizer": "한국정보기술진흥원",
-      "deadline": "2027-01-24",
-      "startDate": "2027-01-01",
+      "deadline": "2027-01-25",
+      "startDate": "2027-01-02",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
       "thumbnailUrl": "",
@@ -91,7 +110,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2027-01-01T12:25:08.659343",
+      "scrapedAt": "2027-01-02T11:59:59.845163",
       "status": "active"
     },
     {
@@ -109,7 +128,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2027-01-01T12:24:22.541785",
+      "scrapedAt": "2027-01-02T11:59:20.214349",
       "status": "active"
     },
     {
@@ -117,8 +136,8 @@
       "title": "제3회 컴투스 글로벌 게임개발 공모전",
       "description": "",
       "organizer": "컴투스",
-      "deadline": "2027-02-25",
-      "startDate": "2027-01-01",
+      "deadline": "2027-02-26",
+      "startDate": "2027-01-02",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112947",
       "thumbnailUrl": "",
@@ -127,7 +146,7 @@
       "tags": [
         "게임"
       ],
-      "scrapedAt": "2027-01-01T12:25:12.554734",
+      "scrapedAt": "2027-01-02T12:00:02.940128",
       "status": "active"
     },
     {
@@ -145,7 +164,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2027-01-01T12:24:22.540949",
+      "scrapedAt": "2027-01-02T11:59:20.213786",
       "status": "active"
     }
   ]
